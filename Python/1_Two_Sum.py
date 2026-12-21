@@ -5,8 +5,7 @@ Time Complexity: O(n)
 Space Complexity: O(n)
 
 Approach:
-For every even positions, the characters are simply added to the output string
-else, return the chr value of the incremented ord of the string character.
+For every number in list find the difference from the target and check if the dict contains the diff as a key if not then store the number with its index else return the indices from the dict.
 """
 class Solution:
     def twoSum(self, nums: list[int], target: int) -> list[int]:
